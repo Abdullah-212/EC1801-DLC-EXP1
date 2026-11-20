@@ -127,7 +127,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="1847" height="1020" alt="exp 1 boolfun" src="https://github.com/user-attachments/assets/709bc06d-0256-4a04-8669-c00cb57b0bd7" />
+<img width="1920" height="1080" alt="EXP NO 1" src="https://github.com/user-attachments/assets/7bf062af-1b04-4cbb-b3b7-ff8d10f010f5" />
+
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
 7. Viva-Voce Questions
